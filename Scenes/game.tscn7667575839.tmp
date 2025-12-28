@@ -1,0 +1,45 @@
+[gd_scene load_steps=4 format=3 uid="uid://nybnbwx1tmjx"]
+
+[ext_resource type="PackedScene" uid="uid://biari36tck7ei" path="res://Scenes/node_container.tscn" id="1_ebmjs"]
+[ext_resource type="Script" uid="uid://xn35wqudcptb" path="res://Scenes/game.gd" id="1_qxrlw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ebmjs"]
+size = Vector2(0, 0)
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_qxrlw")
+
+[node name="nodeContainer" parent="." instance=ExtResource("1_ebmjs")]
+offset_left = 389.0
+offset_top = 40.0
+offset_right = 821.0
+offset_bottom = 594.0
+
+[node name="SelectAreaUI" type="ColorRect" parent="."]
+color = Color(1, 0, 0, 0.615686)
+
+[node name="selectArea" type="Area2D" parent="."]
+
+[node name="selectCollision" type="CollisionShape2D" parent="selectArea"]
+shape = SubResource("RectangleShape2D_ebmjs")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 121.0
+one_shot = true
+autostart = true
+
+[node name="SecTimer" type="Timer" parent="Timer"]
+autostart = true
+
+[node name="TimerLb" type="Label" parent="Timer"]
+offset_left = 781.0
+offset_top = 34.0
+offset_right = 825.0
+offset_bottom = 62.0
+theme_override_font_sizes/font_size = 20
+text = "120s"
+
+[connection signal="body_entered" from="selectArea" to="." method="_on_select_area_body_entered"]
+[connection signal="body_exited" from="selectArea" to="." method="_on_select_area_body_exited"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer/SecTimer" to="." method="_on_sec_timer_timeout"]

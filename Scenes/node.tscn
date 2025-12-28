@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3 uid="uid://bmm3wnhf8xitn"]
+
+[ext_resource type="Script" uid="uid://dpbaw5ofhwed" path="res://Scenes/node.gd" id="1_5g7os"]
+[ext_resource type="Script" uid="uid://c3v32vbbx0bdd" path="res://Scenes/node_obj.gd" id="2_6b8r6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cuujr"]
+size = Vector2(30, 30)
+
+[node name="Node" type="Control" groups=["Node"]]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_5g7os")
+
+[node name="NodeObj" type="StaticBody2D" parent="."]
+script = ExtResource("2_6b8r6")
+
+[node name="highLight" type="ColorRect" parent="NodeObj"]
+visible = false
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 34.0
+offset_bottom = 34.0
+
+[node name="NodeColor" type="ColorRect" parent="NodeObj"]
+custom_minimum_size = Vector2(20, 20)
+offset_right = 30.0
+offset_bottom = 30.0
+color = Color(0.211765, 0.431373, 0.584314, 1)
+
+[node name="InteractArea" type="CollisionShape2D" parent="NodeObj"]
+position = Vector2(15, 15)
+shape = SubResource("RectangleShape2D_cuujr")
+
+[node name="Label" type="Label" parent="NodeObj"]
+offset_top = 1.0
+offset_right = 30.0
+offset_bottom = 30.0
+theme_override_font_sizes/font_size = 16
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
