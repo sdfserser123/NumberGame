@@ -8,9 +8,9 @@ A fast-paced math puzzle game where you need to find and select groups of number
 
 ## Gameplay Demo
 
-![Game Screen](Screenshots/Screenshot 2026-07-07 154344.png)
-![Game Screen](Screenshots/Screenshot 2026-07-07 154644.png)
-![Game Screen](Screenshots/Screenshot 2026-07-07 154712.png)
+![Game Screen 1](Screenshots/Screenshot%202026-07-07%20154344.png)  
+![Game Screen 2](Screenshots/Screenshot%202026-07-07%20154644.png)  
+![Game Screen 3](Screenshots/Screenshot%202026-07-07%20154712.png)
 *Game Screen*
 
 **Watch the full gameplay video here:** [![Watch on YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/_sttaYBhf0k)
