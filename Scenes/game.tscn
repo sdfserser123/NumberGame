@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://nybnbwx1tmjx"]
+[gd_scene format=3 uid="uid://nybnbwx1tmjx"]
 
 [ext_resource type="PackedScene" uid="uid://biari36tck7ei" path="res://Scenes/node_container.tscn" id="1_ebmjs"]
 [ext_resource type="Script" uid="uid://xn35wqudcptb" path="res://Scenes/game.gd" id="1_qxrlw"]
@@ -6,32 +6,32 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ebmjs"]
 size = Vector2(0, 0)
 
-[node name="Game" type="Node2D"]
+[node name="Game" type="Node2D" unique_id=999484065]
 script = ExtResource("1_qxrlw")
 
-[node name="nodeContainer" parent="." instance=ExtResource("1_ebmjs")]
+[node name="nodeContainer" parent="." unique_id=177064836 instance=ExtResource("1_ebmjs")]
 offset_left = 423.0
 offset_top = 51.0
 offset_right = 855.0
 offset_bottom = 605.0
 
-[node name="SelectAreaUI" type="ColorRect" parent="."]
+[node name="SelectAreaUI" type="ColorRect" parent="." unique_id=1671038953]
 color = Color(1, 0, 0, 0.615686)
 
-[node name="selectArea" type="Area2D" parent="."]
+[node name="selectArea" type="Area2D" parent="." unique_id=1120164179]
 
-[node name="selectCollision" type="CollisionShape2D" parent="selectArea"]
+[node name="selectCollision" type="CollisionShape2D" parent="selectArea" unique_id=1666661777]
 shape = SubResource("RectangleShape2D_ebmjs")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1820409566]
 wait_time = 121.0
 one_shot = true
 autostart = true
 
-[node name="SecTimer" type="Timer" parent="Timer"]
+[node name="SecTimer" type="Timer" parent="Timer" unique_id=1578633083]
 autostart = true
 
-[node name="TimerLb" type="Label" parent="Timer"]
+[node name="TimerLb" type="Label" parent="Timer" unique_id=1924125761]
 offset_left = 323.0
 offset_top = 51.0
 offset_right = 367.0
@@ -39,13 +39,13 @@ offset_bottom = 79.0
 theme_override_font_sizes/font_size = 20
 text = "120s"
 
-[node name="ScoreUI" type="Control" parent="."]
+[node name="ScoreUI" type="Control" parent="." unique_id=1650882930]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="ScoreLabel" type="Label" parent="ScoreUI"]
+[node name="ScoreLabel" type="Label" parent="ScoreUI" unique_id=1036573220]
 layout_mode = 0
 offset_left = 781.0
 offset_top = 44.0
@@ -54,7 +54,7 @@ offset_bottom = 79.0
 theme_override_font_sizes/font_size = 25
 text = "Score:"
 
-[node name="ScoreMark" type="Label" parent="ScoreUI"]
+[node name="ScoreMark" type="Label" parent="ScoreUI" unique_id=2074499096]
 layout_mode = 0
 offset_left = 861.0
 offset_top = 45.0
@@ -63,21 +63,22 @@ offset_bottom = 80.0
 theme_override_font_sizes/font_size = 25
 text = "0"
 
-[node name="PauseBtn" type="Button" parent="."]
+[node name="PauseBtn" type="Button" parent="." unique_id=1213197632]
 offset_left = 1042.0
 offset_top = 12.0
 offset_right = 1137.0
 offset_bottom = 62.0
 theme_override_font_sizes/font_size = 30
-text = "Pause"
+text = "Menu
+"
 
-[node name="UI" type="Control" parent="."]
+[node name="UI" type="Control" parent="." unique_id=270060922]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="PauseUI" type="ColorRect" parent="UI"]
+[node name="PauseUI" type="ColorRect" parent="UI" unique_id=1838816945]
 layout_mode = 0
 offset_left = 431.0
 offset_top = -382.0
@@ -85,16 +86,16 @@ offset_right = 719.0
 offset_bottom = -251.0
 color = Color(0.0989, 0.253413, 0.43, 1)
 
-[node name="PauseLb" type="Label" parent="UI/PauseUI"]
+[node name="PauseLb" type="Label" parent="UI/PauseUI" unique_id=1979816240]
 layout_mode = 0
-offset_left = 97.0
+offset_left = 46.0
 offset_top = 5.0
-offset_right = 187.0
+offset_right = 265.0
 offset_bottom = 49.0
 theme_override_font_sizes/font_size = 31
-text = "Pause"
+text = "What's wrong?"
 
-[node name="ContinueBtn" type="Button" parent="UI/PauseUI"]
+[node name="ContinueBtn" type="Button" parent="UI/PauseUI" unique_id=980246269]
 layout_mode = 0
 offset_left = 7.0
 offset_top = 79.0
@@ -103,7 +104,7 @@ offset_bottom = 118.0
 theme_override_font_sizes/font_size = 22
 text = "Continue"
 
-[node name="QuitBtn" type="Button" parent="UI/PauseUI"]
+[node name="QuitBtn" type="Button" parent="UI/PauseUI" unique_id=1137139861]
 layout_mode = 0
 offset_left = 132.0
 offset_top = 78.0
@@ -112,7 +113,7 @@ offset_bottom = 117.0
 theme_override_font_sizes/font_size = 22
 text = "Quit"
 
-[node name="RetryBtn" type="Button" parent="UI/PauseUI"]
+[node name="RetryBtn" type="Button" parent="UI/PauseUI" unique_id=1931930284]
 layout_mode = 0
 offset_left = 213.0
 offset_top = 79.0
@@ -121,7 +122,7 @@ offset_bottom = 118.0
 theme_override_font_sizes/font_size = 22
 text = "Retry"
 
-[node name="EndUI" type="ColorRect" parent="UI"]
+[node name="EndUI" type="ColorRect" parent="UI" unique_id=2077480342]
 layout_mode = 0
 offset_left = 504.0
 offset_top = 802.0
@@ -129,7 +130,7 @@ offset_right = 684.0
 offset_bottom = 976.0
 color = Color(0.0980392, 0.254902, 0.431373, 1)
 
-[node name="EndLb" type="Label" parent="UI/EndUI"]
+[node name="EndLb" type="Label" parent="UI/EndUI" unique_id=488995764]
 layout_mode = 0
 offset_left = 26.0
 offset_top = 8.0
@@ -138,7 +139,7 @@ offset_bottom = 50.0
 theme_override_font_sizes/font_size = 25
 text = "Time's Up!"
 
-[node name="ScoreLb" type="Label" parent="UI/EndUI"]
+[node name="ScoreLb" type="Label" parent="UI/EndUI" unique_id=1591819648]
 layout_mode = 0
 offset_left = 9.0
 offset_top = 60.0
@@ -147,7 +148,7 @@ offset_bottom = 95.0
 theme_override_font_sizes/font_size = 25
 text = "Score:"
 
-[node name="ScoreNum" type="Label" parent="UI/EndUI"]
+[node name="ScoreNum" type="Label" parent="UI/EndUI" unique_id=321529264]
 layout_mode = 0
 offset_left = 96.0
 offset_top = 62.0
@@ -158,7 +159,7 @@ text = "0"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="RetryBtn" type="Button" parent="UI/EndUI"]
+[node name="RetryBtn" type="Button" parent="UI/EndUI" unique_id=166664679]
 layout_mode = 0
 offset_left = 97.0
 offset_top = 126.0
@@ -173,5 +174,6 @@ text = "Retry"
 [connection signal="timeout" from="Timer/SecTimer" to="." method="_on_sec_timer_timeout"]
 [connection signal="pressed" from="PauseBtn" to="." method="_on_pause_btn_pressed"]
 [connection signal="pressed" from="UI/PauseUI/ContinueBtn" to="." method="_on_continue_btn_pressed"]
+[connection signal="pressed" from="UI/PauseUI/QuitBtn" to="." method="_on_quit_btn_pressed"]
 [connection signal="pressed" from="UI/PauseUI/RetryBtn" to="." method="_on_retry_btn_pressed"]
 [connection signal="pressed" from="UI/EndUI/RetryBtn" to="." method="_on_retry_btn_pressed"]

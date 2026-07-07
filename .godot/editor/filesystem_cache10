@@ -1,0 +1,17 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1783413640
+export_presets.cfg::TextFile::-1::1782302677::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D/CompressedTexture2D::3827348180210787029::1766389478::1766389501::1::::<><><>0<>0<>f39b5ea9bf5666e2501754d51118160b<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1783413519::0::1::::<><><>0<>0<><>::
+::res://Scenes/::1782302198
+DeadlockChecker.gd::GDScript/GDScript::8346575037087779954::1766591888::0::1::::<>Node<><>0<>0<><>::
+game.gd::GDScript::1642935145235517699::1782302198::0::1::::<>Node2D<><>0<>0<><>::
+game.tscn::PackedScene::962084053294953489::1782302198::0::1::::<><><>0<>0<><>::uid://biari36tck7ei::::res://Scenes/node_container.tscn<>uid://xn35wqudcptb::::res://Scenes/game.gd
+gridData.gd::GDScript/GDScript::7748786118649653607::1766590271::0::1::::<>Node<><>0<>0<><>::
+menu_game.gd::GDScript::8844613670509996288::1782302122::0::1::::<>Node2D<><>0<>0<><>::
+menu_game.tscn::PackedScene::8448617159574097208::1782302165::0::1::::<><><>0<>0<><>::uid://dyanq3fc5rp4c::::res://Scenes/menu_game.gd
+node.gd::GDScript/GDScript::241594116718674219::1766590487::0::1::::<>Control<><>0<>0<><>::
+node.tscn::PackedScene::3255199397550948571::1766745263::0::1::::<><><>0<>0<><>::uid://dpbaw5ofhwed::::res://Scenes/node.gd<>uid://c3v32vbbx0bdd::::res://Scenes/node_obj.gd
+node_container.gd::GDScript::7094037471098405158::1766745090::0::1::::<>GridContainer<><>0<>0<><>::
+node_container.tscn::PackedScene::2948979427434746016::1766745263::0::1::::<><><>0<>0<><>::uid://dpbaw5ofhwed::::res://Scenes/node.gd<>uid://bmm3wnhf8xitn::::res://Scenes/node.tscn
+node_obj.gd::GDScript/GDScript::6783230318931569797::1766591425::0::1::::<>StaticBody2D<><>0<>0<><>::

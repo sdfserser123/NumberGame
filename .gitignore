@@ -1,3 +1,11 @@
-# Godot 4+ specific ignores
-.godot/
-/android/
+godot/
+
+export_presets.cfg
+
+game.zip
+game.rar
+*.exe
+*.apk
+
+.DS_Store
+Thumbs.db
